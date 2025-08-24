@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 page</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins",sans-serif;
+        }
+        body{
+            background: #091430;
+            color: #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            text-align: center;
+            overflow: hidden;
+        }
+        .container{
+            position: relative;
+            max-width: 600px;
+            z-index: 2;
+            padding: 2rem;
+        }
+        h1{
+            font-size: 10rem;
+            font-weight: bold;
+            color: #38bdf8;
+            text-shadow: 0 0 10px #095475, 0 0 10px #38bdf8;
+            animation: flicker 2s infinite;
+        }
+        @keyframes flicker {
+            0%,19%,21%,23%,25%,54%,56%,100%{
+                opacity: 1;
+            }
+            20%,24%,55%{
+                opacity: 0.4;
+            }
+        }
+        h2{
+            font-size: 2rem;
+            margin: 1rem 0;
+            color: #38bdf8;
+        }
+        p{
+            font-size: 1rem;
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+        a{
+            display: inline-block;
+            padding: 8px;
+            background: #38bdf8;
+            color: #0f172a;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 8px #38bdf8;
+            margin-top: 20px;
+        }
+        a:hover{
+            background: #035379;
+            color: white;
+            transform: scale(0.8);
+
+        }
+        .astronaut{
+            position: absolute;
+            width: 120px;
+            right: 20%;
+            top: 30%;
+            animation: float 2s ease-in infinite;
+            background: white;
+            border: none;
+        }
+        @keyframes float{
+            0%{transform: translateY(0px) rotate(0deg);}
+            50%{transform: translateY(-50px)rotate(10deg);}
+            100%{transform: translateY(0px) rotate(0deg);}
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>404</h1>
+        <h2>LOST IN SPACE</h2>
+        <p>Opps! The page you are looking for vanished
+            into another galaxy
+        </p>
+        <a href="#">Take me home</a>
+    </div>
+        <img src="https://i.pinimg.com/1200x/fd/fd/37/fdfd37ad957f016391a860fa5ce22ff9.jpg" 
+        alt="Astronaut floating" class="astronaut"> 
+    
+    
+</body>
+</html>
